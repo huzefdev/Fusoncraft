@@ -1,0 +1,6 @@
+{
+  "name": "Thumbnail Designer & Video Editor",
+  "description": "Professional thumbnail design and high-retention cinematic video editing portfolio featuring a bespoke interactive quote calculator and strategic briefing terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
